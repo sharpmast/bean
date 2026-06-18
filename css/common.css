@@ -1,0 +1,31 @@
+.button--yellow {
+  font-weight: 700;
+  text-transform: capitalize;
+  padding: 14px 27px;
+  box-shadow: 0 6px 12px 0 rgba(249,192,106,.22);
+  border-radius: 24px;
+  background-color: #f9c06a;
+  transition: .4s  ease-in-out;
+  color: #1E1E1E;
+}
+.button--yellow:hover{
+  background-color: #b4f96a;
+  box-shadow: 0 6px 12px rgba(249, 192, 106, 0.632);
+
+}
+.title {
+  color: #603809;
+  font-size: 54px;
+  font-weight: 700;
+}
+.subttitle p{
+  font-size: 20px;
+  line-height: 1.5;
+}
+.card__items{
+   display: grid;
+  justify-content: center;
+  gap: 20px;
+  row-gap: 40px;
+  grid-template-columns: repeat(4,23.14%);
+}
